@@ -1,0 +1,1 @@
+{"version":1,"defects":[],"times":{"InvoiceCalculatorTest::testCalculateTotal":1.163,"InvoiceCalculatorTest::testApplyDiscount":0,"InvoiceCalculatorTest::testApplyInvalidDiscount":0.239}}
